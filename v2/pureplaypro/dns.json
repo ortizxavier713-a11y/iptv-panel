@@ -1,0 +1,9 @@
+{
+  "seq": 2026122001,
+  "app_name": "PurePlayPro",
+  "message": "",
+  "dns": [
+    { "name": "Servidor 1", "url": "https://mundopro.lat", "activo": true },
+    { "name": "Servidor 2", "url": "https://liketv.pro", "activo": true }
+  ]
+}
